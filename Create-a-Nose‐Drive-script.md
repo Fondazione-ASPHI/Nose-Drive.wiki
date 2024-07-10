@@ -1,5 +1,4 @@
 # Setup
-## system arguments
 
 First, import the track_face() function from the nosedrive library.
 
@@ -23,6 +22,7 @@ import vgamepad as vg # https://pypi.org/project/vgamepad/   https://github.com/
 gamepad = vg.VX360Gamepad()
 ```
 
+# Custom logic
 Now we write a function to define the logic that will bind our face movements to the inputs we want to simulate.
 The parameters of our function we'll be passed by the track_face() function we are going to call later on.
 The way we use those parameters inside our function also depends on how we decide to simulate the inputs and on the library we choose to use for that purpose.
@@ -36,6 +36,7 @@ def logic(nose_x, nose_y, mouth_x, head_tilt, trigger_eyebrows, trigger_mouth_op
   gamepad.reset()
 ```
 
+# Ending
 This is to read the settings JSON file and return a JSON object as dictionary.
 
 ``` python
