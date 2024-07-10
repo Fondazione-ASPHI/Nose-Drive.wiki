@@ -24,8 +24,10 @@ gamepad = vg.VX360Gamepad()
 
 # Custom logic
 Now we write a function to define the logic that will bind our face movements to the inputs we want to simulate.
+
 The parameters of our function we'll be passed by the track_face() function we are going to call later on.
 The way we use those parameters inside our function also depends on how we decide to simulate the inputs and on the library we choose to use for that purpose.
+
 In this example, we are gonna bind the Nose Horizontal movement to the Left Joystick Horizontal Axis of the virtual gamepad and the Nose Vertical movement to the Left Joystick Vertical Axis, using the vgamepad library.
 
 ``` python
