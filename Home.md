@@ -1,1 +1,3 @@
 Welcome to the Nose-Drive wiki!
+
+Here you can find tips on how to create scripts using the [nosedrive](https://pypi.org/project/nosedrive/) Python library, which allows to easily customize how the tracking of your face will affect the simulation of gamepad, keyboard or mouse events, on a virtual device.
