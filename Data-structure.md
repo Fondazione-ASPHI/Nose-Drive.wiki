@@ -16,4 +16,5 @@ This is an example of the JSON setting data files that can be read by the Nose-D
 ```
 * Sensibility values can range between 0 to 5.
 * "pause" and "reset_pos" keys can have alphanumeric values (not case sensitive) and represent the keyboard keys that you would be able to use to pause gamepad emulation or reset the base position while your Nose-Drive script is running.
-* The calibration time represent the amount of time that
+* The calibration time represents the amount of time that the program will wait before starting to emulate the gamepad/keyboard controls, after you run the script.
+* "camera" is an int number representing the index of the camera device that you intend to use for the face tracking.
