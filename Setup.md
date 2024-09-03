@@ -1,3 +1,6 @@
+# ViGEmBUS driver
+The [ViGEmBus driver](https://github.com/ViGEm/ViGEmBus/releases) must be installed because the vgamepad library and the virtual gamepad emulation depend on it.
+
 # Python environment
 Setting up a virtual environment is strongly recommended to avoid conflict between libraries or the pollution of your system Python.
 This can be done in many ways, for example with venv or Anaconda.
