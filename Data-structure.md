@@ -37,3 +37,40 @@ It is a JSON file that bounds a certain movemento to a certain gamepad input, as
     "mouth_left": "Dpad Left"
 }
 ```
+
+## Manually start the script for custom logic
+You can manually start the script that can read and execute this kind of logic JSON files with the following command:
+ `python custom.py my_settings.json my_logic.json`
+
+where
+* this is the script to use: [custom.py](https://github.com/Fondazione-ASPHI/Nose-Drive/blob/main/Nose_Drive_GUI/bin/Debug/net6.0-windows/custom.py)
+* my_settings.json is your json settings file, as shown above
+* my_logic.json is your json logic file, as shown above
+
+## Gamepad inputs names
+This is the list of the gamepad actions that can be recognized by the Nose-Drive GUI software:
+* Left Joystick Right
+* Left Joystick Left
+* Left Joystick Up
+* Left Joystick Down
+* Right Joystick Right
+* Right Joystick Left
+* Right Joystick Up
+* Right Joystick Down
+* A
+* B
+* X
+* Y
+* LT
+* RT
+* LB
+* RB
+* Start
+* Select
+* Dpad Right
+* Dpad Left
+* Dpad Up
+* Dpad Down
+* Right Thumb
+* Left Thumb
+* Home
